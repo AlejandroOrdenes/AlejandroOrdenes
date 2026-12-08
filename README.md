@@ -1,6 +1,6 @@
 ### Hi, I'm Alejandro 👋
 
-AI Engineer & Full Stack Developer based in Santiago, Chile. I build LLM-based products end to end: retrieval and agents, the backend and APIs around them, evaluation, and production deployment on AWS.
+Full Stack Developer based in Santiago, Chile. I build LLM-based products end to end: retrieval and agents, the backend and APIs around them, evaluation, and production deployment on AWS.
 
 Currently at **LabNomade**, building WhatsApp AI agents (Claude API, n8n, PostgreSQL) and the multi-tenant dashboard that clients use to review conversations and leads.
 
